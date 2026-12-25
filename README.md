@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/zyvor-mark.svg" width="88" alt="Zyvor">
-</p>
-
 <h1 align="center">Zyvor Relay</h1>
 <p align="center"><b>Never lose an accepted event.</b><br>
 Durable events. Acknowledged notifications. Idempotent actions. Verified outcomes.</p>
@@ -12,7 +8,7 @@ Durable events. Acknowledged notifications. Idempotent actions. Verified outcome
 </p>
 
 <p align="center">
-  <img src="assets/og.png" alt="Zyvor Relay" width="720">
+  <img src="docs/assets/hero.svg" width="100%" alt="Zyvor Relay: Never lose an accepted event.">
 </p>
 
 
