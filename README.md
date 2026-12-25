@@ -41,3 +41,7 @@ Per device per year, one ladder shared with Fleet, Device Agent, OTA and Nodra: 
 
 ---
 This repository contains the built website only. Licensed under the Zyvor Production Licence v2.0. © 2026 Zyvor AI Labs.
+
+## License
+
+**Free, with no order** ([Relay Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
