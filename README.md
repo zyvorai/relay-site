@@ -12,6 +12,10 @@ Durable events. Acknowledged notifications. Idempotent actions. Verified outcome
 </p>
 
 
+Relay is for teams that cannot afford to drop an alert or repeat an action: it accepts events, delivers notifications until someone acknowledges them, runs actions and checks the outcome.
+
+**Try it:** the [live demo](https://zyvorai.github.io/relay-site/) is a simulation that runs entirely in your browser with made-up data. The Relay core is private; ask [sales@zyvor.dev](mailto:sales@zyvor.dev) for access.
+
 ## Four guarantees
 
 | | Guarantee | What it means |
@@ -29,7 +33,7 @@ Durable events. Acknowledged notifications. Idempotent actions. Verified outcome
 
 ## Open components
 
-[github.com/zyvorai](https://github.com/zyvorai) hosts the adapters. Relay core is private; reach out to Zyvor AI Labs for access.
+Public pieces around the private core: [relay-pubsub](https://github.com/zyvorai/relay-pubsub), [relay-edge](https://github.com/zyvorai/relay-edge) (site and device simulators) and [relay-edge-bridge](https://github.com/zyvorai/relay-edge-bridge).
 
 ## Pricing
 
