@@ -40,7 +40,7 @@ Public pieces around the private core: [relay-pubsub](https://github.com/zyvorai
 **Free to evaluate** for 60 days on any number of nodes (not for production).\
 **Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+Covered by the [Zyvor Production Licence v2.0](LICENSE) with the
 [Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
 Earlier releases keep the licence they shipped with.
 
