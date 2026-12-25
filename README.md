@@ -24,6 +24,16 @@ Relay is for teams that cannot afford to drop an alert or repeat an action: it a
 | 03 | **Idempotent** | Critical actions execute once, even when the network repeats itself. |
 | 04 | **Verified** | Outcomes are checked against reality, not assumed from a 200 OK. |
 
+## How it works
+
+```mermaid
+flowchart LR
+  E[Event] --> P[("Persisted<br/>PostgreSQL")] --> K[Accepted]
+  K --> N["Notify, retry with backoff<br/>until acknowledged"]
+  K --> A["Run action once"]
+  A --> V["Check the outcome"]
+```
+
 ## At a glance
 
 - Single Go binary with an embedded operator console
